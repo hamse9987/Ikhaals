@@ -1,0 +1,6 @@
+{
+  "name": "Ikhlaas School Management System",
+  "description": "Complete School Management System for Ikhlaas Primary, Intermediate & KG School — Learn more, Grow more.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
